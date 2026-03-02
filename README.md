@@ -15,4 +15,4 @@ A simple counter app built using Flutter for practice.
 - Basic UI widgets
 
 ## Author
-Faisal
+Faisal Haroon
